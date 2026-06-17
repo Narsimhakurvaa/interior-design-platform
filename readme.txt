@@ -1,73 +1,120 @@
-======================================================================
-                     INTERIOR DESIGN PLATFORM
-                          Project Overview
-======================================================================
+ Interior Design Platform
 
-OVERVIEW
-----------------------------------------------------------------------
-A full-stack Interior Design Platform built using Spring Boot, MySQL, 
-JWT Authentication, Thymeleaf, and Bootstrap. 
+ Overview
 
-The platform allows users to browse furniture products, manage orders, 
-receive interior design recommendations, and view business analytics 
-through an interactive dashboard.
+Interior Design Platform is a Full Stack Java application developed using Spring Boot, MySQL, JWT Authentication, Thymeleaf, and Bootstrap.
 
+The platform allows users to browse furniture products, manage orders, receive personalized design recommendations, and monitor business analytics through an interactive dashboard.
 
-FEATURES
-----------------------------------------------------------------------
-1. Authentication & Security
-   - User Registration
-   - User Login
-   - JWT (JSON Web Token) Authentication
-   - BCrypt Password Encryption
+---
 
-2. Product Management
-   - Add, Update, and Delete Products
-   - Search Products
-   - Category Filtering
-   - Pagination and Sorting
+ Features:-
 
-3. Order Management
-   - Place Orders
-   - Update Order Status
-   - Revenue Tracking
+Authentication
 
-4. Dashboard & Analytics
-   - Key Metrics: Total Users, Total Products, Total Orders, Total Revenue
-   - Reports: Excel Export, PDF Export
+* User Registration
+* User Login
+* JWT Authentication
+* Password Encryption
 
-5. Recommendation Engine
-   - Room-Based Recommendations
-   - Budget-Based Suggestions
+Product Management
 
+* Add Products
+* Update Products
+* Delete Products
+* Search Products
+* Category Filter
+* Pagination
+* Product Images
 
-TECH STACK
-----------------------------------------------------------------------
-Backend:
-   - Java
-   - Spring Boot
-   - Spring Security
-   - JWT
-   - Hibernate
-   - JPA
+Order Management
 
-Database:
-   - MySQL
+* Place Orders
+* Track Order Status
+* Revenue Tracking
 
-Frontend:
-   - Thymeleaf
-   - Bootstrap
-   - JavaScript
+Dashboard
 
-Tools & Version Control:
-   - Maven
-   - Git
-   - GitHub
-   - Swagger
-   - Postman
+* Total Users
+* Total Products
+* Total Orders
+* Total Revenue
 
+### Reports
 
-AUTHOR
-----------------------------------------------------------------------
+* Excel Export
+* PDF Export
+
+Recommendation Engine
+
+* Room-Based Recommendations
+* Budget-Based Suggestions
+
+---
+
+Tech Stack
+-----------------------
+
+Backend
+
+* Java
+* Spring Boot
+* Spring Security
+* JWT
+* Hibernate
+* JPA
+
+Frontend
+
+* Thymeleaf
+* Bootstrap
+* JavaScript
+* HTML
+* CSS
+
+Database
+
+* MySQL
+
+Tools
+
+* Maven
+* Swagger
+* Postman
+* Git
+* GitHub
+
+---
+Project Structure
+
+src/main/java
+
+* controller
+* service
+* repository
+* entity
+* dto
+* config
+
+src/main/resources
+
+* templates
+* static
+* application.properties
+
+---
+
+Future Enhancements
+
+* Shopping Cart
+* Payment Gateway
+* Email Notifications
+* Role Based Access Control
+
+---
+
+Author
+
 K Narsimhulu
-======================================================================
+
+Java Full Stack Developer | 2025 Graduate
